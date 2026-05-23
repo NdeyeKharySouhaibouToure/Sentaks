@@ -1,0 +1,26 @@
+/* Titres des sections */
+.section-title {
+    margin: 16px 0 4px 0;
+    font-size: 1em;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.en-cours-title {
+    background-color: #e8f4fd;
+    color: #1a6fa8;
+    border-left: 4px solid #1a6fa8;
+}
+
+.termine-title {
+    background-color: #eafaf1;
+    color: #1e8449;
+    border-left: 4px solid #1e8449;
+}
+
+/* Tâches terminées : style visuel distinct */
+#taskListTermine li {
+    opacity: 0.75;
+    color: #555;
+}
